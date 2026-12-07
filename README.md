@@ -1,0 +1,5 @@
+# hello-go
+
+```
+go run .
+```
